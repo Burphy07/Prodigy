@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Neo Stopwatch</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+  <!-- BACKGROUND -->
+
+  <div class="bg"></div>
+
+  <!-- MAIN CONTAINER -->
+
+  <div class="container">
+
+    <!-- TOP -->
+
+    <div class="top-section">
+
+      <h1>NEO STOPWATCH</h1>
+
+      <p>
+        Modern futuristic stopwatch experience
+      </p>
+
+    </div>
+
+    <!-- WATCH -->
+
+    <div class="watch-container">
+
+      <!-- ROTATING RING -->
+
+      <div class="ring"></div>
+
+      <!-- INNER GLASS -->
+
+      <div class="inner-circle">
+
+        <div class="time" id="display">
+
+          00:00:00
+
+        </div>
+
+        <div class="milliseconds" id="milli">
+
+          000
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- BUTTONS -->
+
+    <div class="buttons">
+
+      <button id="start">
+
+        <i class="fa-solid fa-play"></i>
+
+      </button>
+
+      <button id="pause">
+
+        <i class="fa-solid fa-pause"></i>
+
+      </button>
+
+      <button id="reset">
+
+        <i class="fa-solid fa-rotate-left"></i>
+
+      </button>
+
+      <button id="lap">
+
+        <i class="fa-solid fa-flag"></i>
+
+      </button>
+
+    </div>
+
+    <!-- LAPS -->
+
+    <div class="laps">
+
+      <div class="lap-title">
+
+        <i class="fa-solid fa-clock-rotate-left"></i>
+
+        Lap Times
+
+      </div>
+
+      <ul id="lapList"></ul>
+
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>

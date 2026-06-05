@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Modern Tic Tac Toe AI</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+  <!-- BACKGROUND GLOW -->
+
+  <div class="glow glow1"></div>
+  <div class="glow glow2"></div>
+
+  <!-- MAIN CONTAINER -->
+
+  <div class="container">
+
+    <h1>TIC TAC TOE</h1>
+
+    <!-- MODE SELECTION -->
+
+    <div class="mode-buttons">
+
+      <button id="twoPlayerBtn"
+      class="active-mode">
+        2 Player
+      </button>
+
+      <button id="aiBtn">
+        AI Mode
+      </button>
+
+    </div>
+
+    <!-- STATUS -->
+
+    <div class="status" id="status">
+
+      Player X's Turn
+
+    </div>
+
+    <!-- BOARD -->
+
+    <div class="board">
+
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+
+    </div>
+
+    <!-- RESTART -->
+
+    <button id="restart">
+
+      <i class="fa-solid fa-rotate-right"></i>
+
+      Restart Game
+
+    </button>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>

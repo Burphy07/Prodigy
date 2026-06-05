@@ -1,0 +1,405 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins",sans-serif;
+}
+
+body{
+
+  height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  overflow:hidden;
+
+  background:#060816;
+
+  position:relative;
+
+  color:white;
+}
+
+/* BACKGROUND */
+
+.bg{
+
+  position:absolute;
+
+  width:100%;
+  height:100%;
+
+  background:
+  radial-gradient(circle at top left,
+  rgba(0,255,255,0.2),
+  transparent 35%),
+
+  radial-gradient(circle at bottom right,
+  rgba(255,0,255,0.2),
+  transparent 35%);
+
+  filter:blur(20px);
+
+}
+
+/* CONTAINER */
+
+.container{
+
+  width:430px;
+
+  padding:35px;
+
+  border-radius:35px;
+
+  background:
+  rgba(255,255,255,0.06);
+
+  border:
+  1px solid rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(20px);
+
+  box-shadow:
+  0 0 40px rgba(0,255,255,0.15);
+
+  position:relative;
+
+  z-index:1;
+}
+
+/* TOP */
+
+.top-section{
+
+  text-align:center;
+
+  margin-bottom:35px;
+}
+
+.top-section h1{
+
+  font-size:38px;
+
+  letter-spacing:5px;
+
+  margin-bottom:10px;
+
+  background:
+  linear-gradient(
+    90deg,
+    #00ffff,
+    #ff00ff
+  );
+
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:transparent;
+}
+
+.top-section p{
+
+  color:#aaa;
+
+  font-size:15px;
+}
+
+/* WATCH */
+
+.watch-container{
+
+  width:320px;
+  height:320px;
+
+  margin:auto;
+
+  position:relative;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* ANIMATED RING */
+
+.ring{
+
+  position:absolute;
+
+  width:100%;
+  height:100%;
+
+  border-radius:50%;
+
+  background:
+  conic-gradient(
+    #00ffff,
+    #0088ff,
+    #ff00ff,
+    #00ffff
+  );
+
+  animation:rotate 4s linear infinite;
+
+  box-shadow:
+  0 0 30px rgba(0,255,255,0.5);
+
+}
+
+/* INNER CIRCLE */
+
+.inner-circle{
+
+  width:290px;
+  height:290px;
+
+  border-radius:50%;
+
+  background:
+  linear-gradient(
+    145deg,
+    rgba(10,15,35,0.95),
+    rgba(5,8,20,0.98)
+  );
+
+  backdrop-filter:blur(20px);
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  position:relative;
+
+  z-index:2;
+
+  box-shadow:
+  inset 0 0 25px rgba(255,255,255,0.05);
+}
+
+/* TIME */
+
+.time{
+
+  font-size:54px;
+
+  font-weight:bold;
+
+  letter-spacing:4px;
+
+  text-shadow:
+  0 0 10px #00ffff,
+  0 0 20px #00ffff,
+  0 0 40px #00ffff;
+
+}
+
+/* MILLISECONDS */
+
+.milliseconds{
+
+  margin-top:12px;
+
+  font-size:24px;
+
+  color:#ff00ff;
+
+  text-shadow:
+  0 0 10px #ff00ff;
+
+}
+
+/* BUTTONS */
+
+.buttons{
+
+  margin-top:40px;
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:18px;
+}
+
+button{
+
+  width:65px;
+  height:65px;
+
+  border:none;
+
+  border-radius:20px;
+
+  background:
+  rgba(255,255,255,0.08);
+
+  color:white;
+
+  font-size:22px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+  backdrop-filter:blur(10px);
+
+  border:
+  1px solid rgba(255,255,255,0.08);
+
+}
+
+button:hover{
+
+  transform:
+  translateY(-6px)
+  scale(1.08);
+
+  background:
+  linear-gradient(
+    135deg,
+    #00ffff,
+    #ff00ff
+  );
+
+  box-shadow:
+  0 0 20px rgba(0,255,255,0.5);
+
+}
+
+/* LAPS */
+
+.laps{
+
+  margin-top:35px;
+
+  max-height:220px;
+
+  overflow-y:auto;
+
+  padding-right:5px;
+}
+
+.lap-title{
+
+  display:flex;
+
+  justify-content:center;
+  align-items:center;
+
+  gap:10px;
+
+  margin-bottom:18px;
+
+  font-size:20px;
+
+  color:#00ffff;
+}
+
+#lapList{
+
+  list-style:none;
+}
+
+#lapList li{
+
+  padding:15px;
+
+  margin-bottom:12px;
+
+  border-radius:16px;
+
+  background:
+  rgba(255,255,255,0.05);
+
+  border-left:
+  4px solid #00ffff;
+
+  box-shadow:
+  0 0 12px rgba(0,255,255,0.08);
+
+  animation:slide 0.3s ease;
+
+}
+
+/* SCROLLBAR */
+
+.laps::-webkit-scrollbar{
+  width:6px;
+}
+
+.laps::-webkit-scrollbar-thumb{
+
+  background:#00ffff;
+
+  border-radius:10px;
+}
+
+/* ANIMATIONS */
+
+@keyframes rotate{
+
+  100%{
+    transform:rotate(360deg);
+  }
+
+}
+
+@keyframes slide{
+
+  from{
+    opacity:0;
+    transform:translateX(40px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateX(0);
+  }
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:500px){
+
+  .container{
+
+    width:92%;
+
+    padding:25px;
+  }
+
+  .watch-container{
+
+    width:260px;
+    height:260px;
+  }
+
+  .inner-circle{
+
+    width:235px;
+    height:235px;
+  }
+
+  .time{
+
+    font-size:38px;
+  }
+
+  .milliseconds{
+
+    font-size:18px;
+  }
+
+  button{
+
+    width:55px;
+    height:55px;
+
+    font-size:18px;
+  }
+
+}
